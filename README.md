@@ -2,7 +2,7 @@
 
 A tiny experimental repo exploring whether **transformer attention could benefit from using more than one similarity metric instead of just the dot product**.
 
-This started as a quick idea I wanted to test one evening. I hacked together a small transformer, swapped the attention scoring rule, and ran a few controlled experiments. Nothing polished here — just a small playground to see what happens when you let attention choose between different geometric comparisons. 🧪
+This started as a quick idea I wanted to test one evening. I hacked together a small transformer, swapped the attention scoring rule, and ran a few controlled experiments. Nothing polished here, just a small playground to see what happens when you let attention choose between different geometric comparisons. 🧪
 
 Think of it as an **unfinished research notebook in repo form** rather than a final project.
 
@@ -183,12 +183,6 @@ I wanted to test a simple question:
 
 > If we relax the assumption that attention must use a single similarity rule, does anything interesting happen?
 
-The answer so far is:
-
-"Yes, behavior changes — but not necessarily in the direction you expect."
-
-Which is already interesting.
-
 ---
 
 # Possible Next Steps
@@ -202,12 +196,6 @@ If I continue this idea later, the next things worth exploring would be:
 * larger context lengths
 
 But for now this repo is just a **small experimental sandbox**. 🚧
-
----
-
-# License
-
-MIT
 
 ---
 
